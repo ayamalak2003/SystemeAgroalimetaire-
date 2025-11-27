@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1024925824041",
+    "project_id": "agro-84d6b",
+    "storage_bucket": "agro-84d6b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1024925824041:android:053f1539515050a2d1d838",
+        "android_client_info": {
+          "package_name": "com.example.agro"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC0p9BROYfs1Yq4gw8Q2qmmbLuvlW7iAXg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
